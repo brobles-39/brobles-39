@@ -16,8 +16,6 @@ My focus is on designing **resilient, cost-efficient, and scalable systems**, en
 
 **Infrastructure as Code**  
 ![Terraform](https://img.shields.io/badge/Terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-![Terragrunt](https://img.shields.io/badge/Terragrunt-%2300A3E0.svg?style=for-the-badge)
-![AWS CDK](https://img.shields.io/badge/AWS%20CDK-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![CloudFormation](https://img.shields.io/badge/CloudFormation-%23FF4F8B.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Serverless](https://img.shields.io/badge/Serverless_Framework-%23FD5750.svg?style=for-the-badge&logo=serverless&logoColor=white)
 
